@@ -5,7 +5,7 @@ export function Header() {
     <header className="border-b border-border">
       <div className="mx-auto flex h-14 max-w-5xl items-center px-4">
         <Link href="/" className="text-lg font-semibold tracking-tight">
-          Loveca
+          Loveca Notes
         </Link>
       </div>
     </header>

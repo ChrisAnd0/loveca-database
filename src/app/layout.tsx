@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Loveca",
+  title: "Loveca Notes",
   description:
     "Card database and deckbuilder for the Love Live! Series Official Card Game.",
 };
