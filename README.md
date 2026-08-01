@@ -1,4 +1,4 @@
-# Loveca
+# Loveca Notes
 
 An English-language card database and deckbuilder for the **Love Live! Series
 Official Card Game** (Bushiroad). The game is currently Japan-only with no
